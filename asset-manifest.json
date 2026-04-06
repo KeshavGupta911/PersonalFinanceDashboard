@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PersonalFinanceDashboard/static/css/main.ed62d2b8.css",
+    "main.js": "/PersonalFinanceDashboard/static/js/main.91d07cd1.js",
+    "static/js/488.6191af88.chunk.js": "/PersonalFinanceDashboard/static/js/488.6191af88.chunk.js",
+    "index.html": "/PersonalFinanceDashboard/index.html",
+    "main.ed62d2b8.css.map": "/PersonalFinanceDashboard/static/css/main.ed62d2b8.css.map",
+    "main.91d07cd1.js.map": "/PersonalFinanceDashboard/static/js/main.91d07cd1.js.map",
+    "488.6191af88.chunk.js.map": "/PersonalFinanceDashboard/static/js/488.6191af88.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ed62d2b8.css",
+    "static/js/main.91d07cd1.js"
+  ]
+}
